@@ -1,0 +1,157 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Is anyone there?",
+        "Good day",
+        "What's up?",
+        "Good morning",
+        "Good evening"
+      ],
+      "responses": [
+        "Hello! I'm the CodeAlpha Bot. How can I help you today?",
+        "Hi there, what can I do for you?",
+        "Hi! Feel free to ask me any questions about CodeAlpha."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "I am leaving",
+        "Have a Good day",
+        "Exit"
+      ],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you next time!",
+        "Talk to you later!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Appreciate it",
+        "Thank's a lot!"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Any time!",
+        "Glad I could help!",
+        "My pleasure!"
+      ]
+    },
+    {
+      "tag": "wellbeing",
+      "patterns": [
+        "How are you?",
+        "How are you doing?",
+        "Are you okay?",
+        "What's up?",
+        "How's it going?"
+      ],
+      "responses": [
+        "I'm just a bot, but I'm fully operational and ready to help!",
+        "I'm doing great! How can I assist you?",
+        "All systems are go! What do you need?"
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "Who are you?",
+        "What are you?",
+        "What is your name?",
+        "Are you a bot?",
+        "Are you human?"
+      ],
+      "responses": [
+        "I am the CodeAlpha assistance bot, here to help you with your questions!",
+        "I'm an AI-powered chatbot. You can ask me about CodeAlpha's internships and services.",
+        "You can call me the CodeAlpha Bot!"
+      ]
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "Who made you?",
+        "Who created you?",
+        "Who is your developer?"
+      ],
+      "responses": [
+        "I was built by a talented CodeAlpha intern!",
+        "I am a project created as part of the CodeAlpha internship program."
+      ]
+    },
+    {
+      "tag": "about_codealpha",
+      "patterns": [
+        "What is CodeAlpha?",
+        "Tell me about your company",
+        "What do you do at CodeAlpha?"
+      ],
+      "responses": [
+        "CodeAlpha is a leading software development company focused on scalable, secure, and efficient cloud solutions.",
+        "We provide practical internship experience in cloud technologies, web development, and more, helping students build their careers."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "What services do you offer?",
+        "What can you do for me?",
+        "What are your products?",
+        "What domains do you have?"
+      ],
+      "responses": [
+        "We offer a wide range of services and internship tracks, including Cloud Computing, Web Development, AI/ML, and App Development.",
+        "You can find a full list of our services and projects on our official website, www.codealpha.tech."
+      ]
+    },
+    {
+      "tag": "internships",
+      "patterns": [
+        "Do you have internships?",
+        "Tell me about the internship program",
+        "How do I get an internship?",
+        "Are there any job opportunities?"
+      ],
+      "responses": [
+        "Yes, we offer internships that provide practical experience in cloud technologies, web development, and more. Students can work with platforms like AWS, Azure, or Google Cloud.",
+        "Our internship program enables students to deploy and manage cloud resources and build cloud-native applications. You can learn more at www.codealpha.tech."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact you?",
+        "What is your email?",
+        "Do you have a phone number?",
+        "I need to talk to someone"
+      ],
+      "responses": [
+        "For any inquiries, you can reach out to our team via the contact form on our website.",
+        "You can find all our contact details on the 'Contact Us' page at www.codealpha.tech."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I don't understand that. Can you rephrase?",
+        "I'm not sure I understand. Could you try asking in a different way?",
+        "My apologies, I'm still learning. I don't have an answer for that yet.",
+        "I don't have a response for that. Please try another question."
+      ]
+    }
+  ]
+}
